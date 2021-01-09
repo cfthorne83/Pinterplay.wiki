@@ -27,4 +27,4 @@
 - Users can search pins through key words
 
 
-## 7. Production README(1 day)
+## 7. Production README(.5 day)
