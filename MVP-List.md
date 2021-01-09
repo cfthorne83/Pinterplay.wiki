@@ -1,6 +1,6 @@
 ## 1. Hosting on Heroku(1 day)
 
-## 2. New account creation, login, and guest/demo login (2 days)
+## 2. New account creation, login, and guest login (2 days)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (pinning, browsing)
