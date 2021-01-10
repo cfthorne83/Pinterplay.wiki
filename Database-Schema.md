@@ -13,3 +13,23 @@
 * index on session_token, unique: true
 
 ## **pins**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | string    | not null                       |
+| pinner_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* creator_id references users
+* pinner_id references users
+* index on creator_id
+* index on pinner_id
+
+## **boards**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+* index on user_id
