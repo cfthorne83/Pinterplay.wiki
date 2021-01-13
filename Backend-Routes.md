@@ -2,7 +2,6 @@
 * GET / StaticPagesController#root -sign in or sign up for logged out user / feed for logged in user
 # API Endpoints
 ## users
-* GET /api/users -returns all users for feed
 * GET /api/users/:id -user profile
 * POST /api/users -sign up
 ## session
