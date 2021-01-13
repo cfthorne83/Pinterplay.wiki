@@ -1,5 +1,5 @@
 # HTML
-* GET / StaticPagesController#root -sign in or sign up for logged out user / feed for logged in user
+* GET / StaticPagesController#root
 # API Endpoints
 ## users
 * GET /api/users/:id -user profile
