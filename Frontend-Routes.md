@@ -1,4 +1,4 @@
-# Components
+Components
 
 * Root
 
@@ -7,37 +7,38 @@
     * main component
     * Footer
 
-# Routes; will render components between NavBar and Footer
+Routes
 
 * /
   * Splash
+
 * /login
   * SessionForm
+
 * /signup
   * SessionForm
+
 * /feed
   * PinIndex
     * PinIndexItem
 
-pins from user's followed boards/users (** is this needed? same as '/'? **)
-/users/:userId
+* /users/:userId
+  * ProfileComponent
+  * BoardIndex
+    * BoardIndexItem
 
-user profile w/ their boards
-/users/:userId/boards
+* /users/:userId/pins
+  * PinIndex
+    * PinIndexItem
 
-user's boards
-/users/:userId/pins
+* /boards/new
+  * BoardForm
 
-user's pins
-/boards/new
+* /board/:id
+  * BoardShow
 
-BoardForm
-/board/:id
+* /pins/new
+  * PinForm
 
-BoardShow
-/pins/new
-
-PinForm
-/pin/:id
-
-PinShow
+* /pin/:id
+  * PinShow
