@@ -6,7 +6,7 @@
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (pinning, browsing)
 
-## 2. User profile editing
+## 3. User profile editing
 - Users can upload a profile picture
 
 ## 4. Boards(2 days)
